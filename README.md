@@ -3,5 +3,5 @@
 Daily programming records.
 
 Down:
-- Draw Ideas By AI: https://www.drawmoment.com
-- Piano Tiles Game: https://www.pianotilesgames.com
+- [Simple AI Box](https://simpleaibox.com)
+- [Your AI Hunt](https://youraihunt.com)
